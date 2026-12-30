@@ -272,6 +272,9 @@
       box-shadow: 0 20px 60px rgba(0,0,0,0.4);
     }
     .app-card:hover::before { opacity: 1; }
+    .app-card.upcoming { border-style: dashed; }
+    .app-card.upcoming:hover { border-color: var(--border); transform: none; box-shadow: none; }
+    .app-card.upcoming:hover::before { opacity: 0; }
 
     .app-icon {
       width: 64px; height: 64px;
@@ -473,19 +476,95 @@
           <div class="app-arrow">→</div>
         </a>
 
-        <!-- Placeholder for future apps -->
-        <div class="app-card" style="opacity:0.4;cursor:default;border-style:dashed;">
+        <!-- Upcoming apps. When one is published, make it a link like Fresh Keeper. -->
+        <div class="app-card upcoming">
           <div style="display:flex;align-items:center;gap:16px;">
-            <div class="app-icon" style="background:rgba(255,255,255,0.03);">✦</div>
+            <img class="app-icon" src="/icons/toli.png" width="64" height="64" alt="" />
             <div class="app-meta">
-              <div class="app-name">Coming Soon</div>
-              <div class="app-desc">Another thoughtful app is on the way.</div>
+              <div class="app-name">Toli</div>
+              <div class="app-desc">Imposter and Charades for friends and family, on one phone.</div>
             </div>
           </div>
           <div class="app-tags">
-            <span class="tag">In Development</span>
+            <span class="tag green">Coming soon</span>
+            <span class="tag">Party game</span>
+            <span class="tag">Works offline</span>
           </div>
-          <div class="app-arrow">→</div>
+        </div>
+
+        <div class="app-card upcoming">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img class="app-icon" src="/icons/habitleague.png" width="64" height="64" alt="" />
+            <div class="app-meta">
+              <div class="app-name">Habit League</div>
+              <div class="app-desc">A 21-day habit challenge with friends, with weekly targets and a leaderboard.</div>
+            </div>
+          </div>
+          <div class="app-tags">
+            <span class="tag green">Coming soon</span>
+            <span class="tag">Habits</span>
+            <span class="tag">2 to 8 friends</span>
+          </div>
+        </div>
+
+        <div class="app-card upcoming">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img class="app-icon" src="/icons/biodata-card.png" width="64" height="64" alt="" />
+            <div class="app-meta">
+              <div class="app-name">Biodata Card</div>
+              <div class="app-desc">Make a marriage biodata and share it as a PDF or picture.</div>
+            </div>
+          </div>
+          <div class="app-tags">
+            <span class="tag green">Coming soon</span>
+            <span class="tag">PDF maker</span>
+            <span class="tag">Works offline</span>
+          </div>
+        </div>
+
+        <div class="app-card upcoming">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img class="app-icon" src="/icons/bikelog.png" width="64" height="64" alt="" />
+            <div class="app-meta">
+              <div class="app-name">Bike Log</div>
+              <div class="app-desc">Know your bike’s real mileage, and keep track of fuel and service.</div>
+            </div>
+          </div>
+          <div class="app-tags">
+            <span class="tag green">Coming soon</span>
+            <span class="tag">Fuel and service</span>
+            <span class="tag">Works offline</span>
+          </div>
+        </div>
+
+        <div class="app-card upcoming">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img class="app-icon" src="/icons/hideit.png" width="64" height="64" alt="" />
+            <div class="app-meta">
+              <div class="app-name">Hide It</div>
+              <div class="app-desc">Cover phone numbers, UPI IDs and faces in screenshots before you share them.</div>
+            </div>
+          </div>
+          <div class="app-tags">
+            <span class="tag green">Coming soon</span>
+            <span class="tag">Privacy</span>
+            <span class="tag">Works offline</span>
+          </div>
+        </div>
+
+        <div class="app-card upcoming">
+          <div style="display:flex;align-items:center;gap:16px;">
+            <img class="app-icon" src="/icons/gharlog.png" width="64" height="64" alt="" />
+            <div class="app-meta">
+              <div class="app-name">Ghar Log</div>
+              <div class="app-desc">Milk, newspaper and house help bills that show every step.</div>
+            </div>
+          </div>
+          <div class="app-tags">
+            <span class="tag green">Coming soon</span>
+            <span class="tag">Household</span>
+            <span class="tag">Works offline</span>
+          </div>
         </div>
 
       </div>
